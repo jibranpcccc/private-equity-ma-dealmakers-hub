@@ -1,5 +1,24 @@
 [
   {
+    "id": "private-equity-m-a-dealmakers-hub-reddit-12",
+    "title": "Commercial Real Estate & Syndications",
+    "platform": "Reddit",
+    "category": "Commercial",
+    "memberCount": "120,000+ members",
+    "description": "High-tier institutional and private syndication community covering multifamily assets, cap rates, and deal structuring.",
+    "joinUrl": "https://www.reddit.com/r/CommercialRealEstate/",
+    "tags": [
+      "commercial",
+      "syndication",
+      "multifamily",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-02"
+  },
+  {
     "id": "private-equity-m-a-dealmakers-hub-reddit-11",
     "title": "Real Estate Mastermind Subreddit",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-30"
   },
   {
@@ -1005,24 +1024,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "private-equity-m-a-dealmakers-hub-reddit-12",
-    "title": "Commercial Real Estate & Syndications",
-    "platform": "Reddit",
-    "category": "Commercial",
-    "memberCount": "120,000+ members",
-    "description": "High-tier institutional and private syndication community covering multifamily assets, cap rates, and deal structuring.",
-    "joinUrl": "https://www.reddit.com/r/CommercialRealEstate/",
-    "tags": [
-      "commercial",
-      "syndication",
-      "multifamily",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "private-equity-m-a-dealmakers-hub-reddit-13",
