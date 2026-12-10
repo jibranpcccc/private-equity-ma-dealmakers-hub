@@ -1,5 +1,24 @@
 [
   {
+    "id": "private-equity-m-a-dealmakers-hub-reddit-17",
+    "title": "Realtors & Investor Agents Exchange",
+    "platform": "Reddit",
+    "category": "Realtors",
+    "memberCount": "130,000+ members",
+    "description": "Network of investor-friendly licensed agents, pocket listings, MLS insights, and broker collaboration.",
+    "joinUrl": "https://www.reddit.com/r/realtors/",
+    "tags": [
+      "realtors",
+      "mls",
+      "pocket-listings",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10"
+  },
+  {
     "id": "private-equity-m-a-dealmakers-hub-reddit-16",
     "title": "Acquisitions & First-Time Buyers",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09"
   },
   {
@@ -1100,24 +1119,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "private-equity-m-a-dealmakers-hub-reddit-17",
-    "title": "Realtors & Investor Agents Exchange",
-    "platform": "Reddit",
-    "category": "Realtors",
-    "memberCount": "130,000+ members",
-    "description": "Network of investor-friendly licensed agents, pocket listings, MLS insights, and broker collaboration.",
-    "joinUrl": "https://www.reddit.com/r/realtors/",
-    "tags": [
-      "realtors",
-      "mls",
-      "pocket-listings",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "private-equity-m-a-dealmakers-hub-reddit-18",
