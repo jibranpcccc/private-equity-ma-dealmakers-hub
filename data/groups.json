@@ -1,5 +1,24 @@
 [
   {
+    "id": "private-equity-m-a-dealmakers-hub-reddit-19",
+    "title": "Mortgages & Creative Financing Hub",
+    "platform": "Reddit",
+    "category": "Creative Finance",
+    "memberCount": "65,000+ members",
+    "description": "Subject-to financing, seller finance notes, hard money lending, and BRRRR refinancing execution.",
+    "joinUrl": "https://www.reddit.com/r/Mortgages/",
+    "tags": [
+      "creative-finance",
+      "mortgages",
+      "lending",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18"
+  },
+  {
     "id": "private-equity-m-a-dealmakers-hub-reddit-18",
     "title": "PropTech & Automated Deal Finding",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14"
   },
   {
@@ -1138,24 +1157,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "private-equity-m-a-dealmakers-hub-reddit-19",
-    "title": "Mortgages & Creative Financing Hub",
-    "platform": "Reddit",
-    "category": "Creative Finance",
-    "memberCount": "65,000+ members",
-    "description": "Subject-to financing, seller finance notes, hard money lending, and BRRRR refinancing execution.",
-    "joinUrl": "https://www.reddit.com/r/Mortgages/",
-    "tags": [
-      "creative-finance",
-      "mortgages",
-      "lending",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "private-equity-m-a-dealmakers-hub-reddit-20",
