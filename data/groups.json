@@ -1,5 +1,24 @@
 [
   {
+    "id": "private-equity-m-a-dealmakers-hub-discord-23",
+    "title": "Global Investing & Real Estate Guild",
+    "platform": "Discord",
+    "category": "Investing",
+    "memberCount": "150,000+ members",
+    "description": "Multi-asset investment discussions with dedicated real estate channels, market updates, and portfolio tracking.",
+    "joinUrl": "https://discord.gg/investing",
+    "tags": [
+      "investing",
+      "real-estate",
+      "discord",
+      "portfolios"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-28"
+  },
+  {
     "id": "private-equity-m-a-dealmakers-hub-discord-22",
     "title": "Real Estate Global Discord Server",
     "platform": "Discord",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-26"
   },
   {
@@ -1214,24 +1233,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "private-equity-m-a-dealmakers-hub-discord-23",
-    "title": "Global Investing & Real Estate Guild",
-    "platform": "Discord",
-    "category": "Investing",
-    "memberCount": "150,000+ members",
-    "description": "Multi-asset investment discussions with dedicated real estate channels, market updates, and portfolio tracking.",
-    "joinUrl": "https://discord.gg/investing",
-    "tags": [
-      "investing",
-      "real-estate",
-      "discord",
-      "portfolios"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "private-equity-m-a-dealmakers-hub-discord-24",
